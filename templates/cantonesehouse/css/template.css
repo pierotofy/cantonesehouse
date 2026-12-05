@@ -277,6 +277,17 @@ table.businesshours tr.today{
   color: black;
 }
 
+table.businesshours tr.holiday{
+  color: #b00000;
+}
+
+table.businesshours tr.holidaynote td{
+  color: #b00000;
+  font-weight: bold;
+  font-style: italic;
+  padding-top: 4px;
+}
+
 table.businesshours td.day{
   text-align: left;
   padding-left: 0px;
